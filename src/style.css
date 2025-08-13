@@ -1,0 +1,333 @@
+@import "tailwindcss";
+
+/* Panel Components */
+.panel {
+  @apply border border-gray-200 rounded-md p-5 mb-5 bg-white;
+}
+
+.panel-lg {
+  @apply bg-white border border-gray-200 rounded-lg p-5 mb-5;
+}
+
+.panel-header {
+  @apply mb-4;
+}
+
+.panel-header-with-collapse {
+  @apply flex justify-between items-center mb-4;
+}
+
+.panel-title {
+  @apply text-lg font-semibold text-gray-800 m-0;
+}
+
+.panel-title-gray {
+  @apply m-0 mb-4 text-lg font-semibold text-gray-700;
+}
+
+/* Form Elements */
+.form-field {
+  @apply mb-4;
+}
+
+.form-field-spaced {
+  @apply space-y-2;
+}
+
+.field-label {
+  @apply block mb-1.5 font-medium text-gray-700;
+}
+
+.field-label-sm {
+  @apply block text-sm font-medium text-gray-700 mb-2;
+}
+
+.text-input {
+  @apply w-full py-2.5 px-3 border border-gray-300 rounded text-sm transition-colors duration-200 box-border focus:outline-none focus:border-blue-600 focus:shadow-[0_0_0_2px_rgba(37,99,235,0.1)];
+}
+
+.text-input-md {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.select-input {
+  @apply w-full p-2.5 border border-gray-300 rounded-md bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-blue-600 text-white border-0 rounded px-5 py-2.5 cursor-pointer text-sm font-semibold transition-colors hover:bg-blue-700 disabled:bg-gray-400 disabled:cursor-not-allowed relative;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 border border-gray-300 rounded px-4 py-2 cursor-pointer text-sm hover:bg-gray-200 transition-colors;
+}
+
+.btn-icon {
+  @apply w-8 h-8 flex items-center justify-center bg-gray-100 hover:bg-gray-200 border border-gray-300 rounded text-gray-600 hover:text-gray-800 text-lg font-mono leading-none transition-colors duration-200;
+}
+
+.btn-remove {
+  @apply w-8 h-8 flex items-center justify-center bg-white hover:bg-red-50 border border-gray-300 hover:border-red-300 rounded text-gray-600 hover:text-red-600 text-lg leading-none transition-colors duration-200;
+}
+
+.btn-collapse {
+  @apply w-8 h-8 flex items-center justify-center bg-gray-100 hover:bg-gray-200 border border-gray-300 rounded text-gray-600 hover:text-gray-800 text-lg font-mono leading-none transition-colors duration-200;
+}
+
+.btn-add-option {
+  @apply w-full px-4 py-3 bg-blue-50 hover:bg-blue-100 border-2 border-dashed border-blue-300 rounded-lg text-blue-600 hover:text-blue-700 font-medium transition-colors duration-200;
+}
+
+.btn-asset {
+  @apply px-3 py-2 bg-gray-100 hover:bg-gray-200 border border-gray-300 rounded text-sm text-gray-700 transition-colors duration-200;
+}
+
+/* Asset Preview and Management */
+.media-preview {
+  @apply flex items-center gap-2 p-2 bg-gray-50 border border-gray-200 rounded;
+}
+
+.asset-thumbnail {
+  @apply w-12 h-12 object-cover rounded border border-gray-300;
+}
+
+.asset-title {
+  @apply text-sm text-gray-600 truncate max-w-[120px];
+}
+
+.asset-selection-actions {
+  @apply flex gap-2 flex-wrap;
+}
+
+.asset-selected-state {
+  @apply flex items-center justify-between gap-3;
+}
+
+.asset-selected {
+  @apply flex items-center justify-between gap-3 p-3 bg-gray-50 border border-gray-200 rounded;
+}
+
+.asset-preview {
+  @apply flex items-center gap-2;
+}
+
+.asset-actions {
+  @apply flex gap-2;
+}
+
+.btn-asset-small {
+  @apply px-2 py-1 bg-gray-100 hover:bg-gray-200 border border-gray-300 rounded text-xs text-gray-700 transition-colors duration-200;
+}
+
+.btn-small {
+  @apply px-2 py-1 text-xs;
+}
+
+/* Type Selector */
+.type-selector-container {
+  @apply mb-6;
+}
+
+.type-selector-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+}
+
+.type-selector-option {
+  @apply flex items-center p-3 border border-gray-200 rounded-lg cursor-pointer transition-all duration-200 hover:border-blue-300 hover:bg-blue-50;
+}
+
+.type-selector-option.selected {
+  @apply border-blue-500 bg-blue-50 shadow-sm;
+}
+
+.type-selector-icon {
+  @apply text-lg mr-3 text-gray-600;
+}
+
+.type-selector-label {
+  @apply text-sm font-medium text-gray-700;
+}
+
+/* Option Items */
+.option-item {
+  @apply border border-gray-200 rounded-lg p-4 mb-4 bg-white;
+}
+
+.option-header {
+  @apply flex justify-between items-center mb-3;
+}
+
+.option-title {
+  @apply font-medium text-gray-700;
+}
+
+.option-controls {
+  @apply flex gap-2;
+}
+
+.option-content {
+  @apply space-y-4;
+}
+
+.content-grid {
+  @apply space-y-6;
+}
+
+.content-grid.with-preview {
+  @apply space-y-6;
+}
+
+.content-column {
+  @apply w-full;
+}
+
+.option-settings {
+  @apply space-y-4;
+}
+
+.main-container {
+  @apply max-w-4xl mx-auto p-6;
+}
+
+.main-header {
+  @apply flex justify-between items-center mb-6;
+}
+
+.main-title {
+  @apply text-xl font-bold text-gray-900;
+}
+
+.header-actions {
+  @apply flex gap-2;
+}
+
+.checkbox-field {
+  @apply flex items-center gap-2 text-sm text-gray-700;
+}
+
+.checkbox-input {
+  @apply w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500;
+}
+
+/* Empty State */
+.empty-state {
+  @apply text-center py-12 text-gray-500;
+}
+
+.empty-state-title {
+  @apply text-lg font-medium mb-2;
+}
+
+/* Issues/Errors */
+.issues-container {
+  @apply mt-6 p-4 bg-red-50 border border-red-200 rounded-lg;
+}
+
+.issues-title {
+  @apply text-red-800 font-medium mb-2;
+}
+
+.issues-list {
+  @apply space-y-1;
+}
+
+.issues-item {
+  @apply text-red-700 text-sm;
+}
+
+/* Progress Steps */
+.progress-container {
+  @apply mb-8;
+}
+
+.progress-steps {
+  @apply flex items-center justify-center space-x-8;
+}
+
+.progress-step {
+  @apply flex items-center text-sm;
+}
+
+.progress-step-number {
+  @apply flex-shrink-0 w-6 h-6 flex items-center justify-center bg-blue-100 text-blue-800 text-sm font-medium rounded-full;
+}
+
+.progress-step-label {
+  @apply flex-1 text-gray-900;
+}
+
+.progress-step-check {
+  @apply flex-shrink-0 text-green-600 text-lg;
+}
+
+.completion-message {
+  @apply text-center py-8 text-gray-500 italic;
+}
+
+/* Status Messages */
+.status-success {
+  @apply mt-1.5 text-green-600 text-xs flex items-center gap-1;
+}
+
+.status-error {
+  @apply mt-1.5 text-red-600 text-xs;
+}
+
+.validation-messages {
+  @apply space-y-2;
+}
+
+.validation-error-box {
+  @apply px-3 py-2 bg-red-50 border border-red-200 rounded text-red-700 text-sm;
+}
+
+.validation-success {
+  @apply mt-1.5 text-green-600 text-xs flex items-center gap-1;
+}
+
+.validation-error {
+  @apply mt-1.5 text-red-600 text-xs;
+}
+
+/* Localhost Warning Component */
+.localhost-warning {
+  @apply bg-amber-50 border border-amber-200 rounded-lg p-4 mb-6 flex items-start gap-3;
+}
+
+.localhost-warning-icon {
+  @apply text-amber-600 text-xl flex-shrink-0;
+}
+
+.localhost-warning-content {
+  @apply flex-1;
+}
+
+.localhost-warning-title {
+  @apply font-medium text-amber-800 mb-1;
+}
+
+.localhost-warning-text {
+  @apply text-amber-700 text-sm leading-relaxed;
+}
+
+.localhost-warning-code {
+  @apply bg-amber-100 px-2 py-1 rounded font-mono text-sm;
+}
+
+.localhost-warning-button {
+  @apply mt-3 px-3 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-sm font-medium rounded transition-colors duration-200;
+}
+
+/* Debug Section */
+.debug-section {
+  @apply mt-8 border border-gray-300 rounded bg-gray-50;
+}
+
+.debug-summary {
+  @apply p-3 cursor-pointer font-medium border-b border-gray-300 bg-gray-100 hover:bg-gray-200 transition-colors;
+}
+
+.debug-content {
+  @apply m-0 p-4 text-xs overflow-auto bg-white font-mono whitespace-pre;
+}
